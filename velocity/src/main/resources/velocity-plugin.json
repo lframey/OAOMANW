@@ -1,0 +1,12 @@
+{
+  "id": "dupenames",
+  "name": "DupeNamesVelocity",
+  "version": "1.0.0",
+  "description": "Allows multiple sessions sharing the same visible name by rewriting internal GameProfile name/UUID.",
+  "url": "https://example.com",
+  "authors": [
+    "YourName"
+  ],
+  "dependencies": [],
+  "main": "com.example.dupenames.velocity.DupeNamesVelocity"
+}

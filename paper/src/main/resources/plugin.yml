@@ -1,0 +1,6 @@
+name: DupeNamesPaper
+main: com.example.dupenames.paper.DupeNamesPaper
+version: 1.0.0
+api-version: '1.21'
+author: YourName
+description: Normalizes display names so multiple sessions can share the same visible nick.

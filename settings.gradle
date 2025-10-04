@@ -1,0 +1,2 @@
+rootProject.name = "mc-dupe-names"
+include("velocity", "paper")
